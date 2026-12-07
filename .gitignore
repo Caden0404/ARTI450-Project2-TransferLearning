@@ -1,0 +1,28 @@
+# Dataset images and large archives
+dataset/
+vehicle_data/
+data/
+*.zip
+*.7z
+*.rar
+
+# Saved model weights and generated outputs
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pkl
+*.pickle
+results/
+outputs/
+checkpoints/
+
+# Python/Jupyter and local secrets
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+*.py[cod]
+.DS_Store

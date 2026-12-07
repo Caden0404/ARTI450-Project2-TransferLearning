@@ -1,0 +1,35 @@
+{
+  "source_zip": "C:\\Users\\Caden\\Downloads\\Transport_data.zip",
+  "classes": [
+    "bus",
+    "boat",
+    "helicopter"
+  ],
+  "seed": 42,
+  "target_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "resizing": "keep aspect ratio, pad with neutral gray to 224x224",
+  "counts": {
+    "train": {
+      "bus": 129,
+      "boat": 133,
+      "helicopter": 129
+    },
+    "val": {
+      "bus": 28,
+      "boat": 28,
+      "helicopter": 28
+    },
+    "test": {
+      "bus": 27,
+      "boat": 29,
+      "helicopter": 27
+    }
+  },
+  "total": 558,
+  "skipped": {},
+  "important": "Use the same splits for all four architectures. Apply each architecture's preprocess_input at model input time. Never tune using test images."
+}
